@@ -1,0 +1,9 @@
+{
+  "name": "football-empire-auto",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Persian European football dashboard powered by football-data.org",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "dotenv": "^16.4.7", "express": "^4.21.2" },
+  "engines": { "node": ">=18" }
+}
